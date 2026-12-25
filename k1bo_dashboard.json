@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 00:28:35 WIB"
+  "dibuat_wib": "2026-12-26 01:19:44 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-25T17:28:39",
+ "dibuat": "2026-12-25T18:19:46",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1259,6 +1259,15 @@
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
    "total": 69
+  },
+  "placebo": {
+   "lulus": true,
+   "neg_lolos": 0,
+   "neg_n": 10,
+   "neg_batas": 1,
+   "pos_lolos": 5,
+   "pos_n": 5,
+   "rata_net_bps": -0.013104252091730117
   }
  },
  "trials_tabel": [

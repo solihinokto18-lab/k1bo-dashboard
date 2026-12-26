@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 21:59:25 WIB"
+  "dibuat_wib": "2026-12-26 22:05:47 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T14:59:28",
+ "dibuat": "2026-12-26T15:05:50",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1246,7 +1246,7 @@
    "KANDIDAT LEMAH (gagal Bonferroni 0,005)": 1,
    "GUGUR (holdout tak konfirmasi)": 1,
    "GESER (distribusi/mean R beda nyata)": 1,
-   "TANPA EDGE (gerbang penuh belum lengkap: PBO, OOS, swap, slippage nyata belum terukur) — kandidat menarik untuk demo forward, BUKAN klaim edge": 1
+   "TANPA EDGE (negatif setelah biaya nyata: mean -0,4836R, t=-15,91, PF 0,827, 4/4 fold negatif)": 1
   },
   "terbaik": {
    "acc": 0.75,
@@ -1444,13 +1444,13 @@
    "ts": null,
    "model": null,
    "skema": "follow_scalper_m1_btcusdm",
-   "sumber": "mt5_m1 BTCUSDm 2026-10-18..2026-12-26 (100.000 bar, spread seragam 640 pt = $6,45)",
-   "verdict": "TANPA EDGE (gerbang penuh belum lengkap: PBO, OOS, swap, slippage nyata belum terukur) — kandidat menarik untuk demo forward, BUKAN klaim edge",
+   "sumber": "mt5_m1 BTCUSDm 2026-10-18..2026-12-26 (100.000 bar, spread 640 pt = $6,40)",
+   "verdict": "TANPA EDGE (negatif setelah biaya nyata: mean -0,4836R, t=-15,91, PF 0,827, 4/4 fold negatif)",
    "lulus": false,
    "acc": null,
-   "dsr": 1.0,
+   "dsr": 0.0,
    "net_bps": null,
-   "catatan": "LOLOS gerbang dasar: t=9,78, p blok-tanda=0,0002, DSR 1,0, block-bootstrap CI [0,2385;0,3577], 4/4 fold positif (0,319/0,303/0,455/0,112), PF 1,131. Risiko rezi"
+   "catatan": "KOREKSI 22:00 WIB (cross-check Hermes): bug point BTC 0,001 -> 0,01; biaya spread 10x terlalu kecil. Angka lama +0,2973R/PF 1,131/DSR 1,0 DICABUT. Dengan biaya "
   }
  ],
  "prasyarat": {

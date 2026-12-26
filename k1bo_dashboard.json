@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 19:33:48 WIB"
+  "dibuat_wib": "2026-12-26 19:45:36 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T12:33:50",
+ "dibuat": "2026-12-26T12:45:38",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 73,
+  "total": 74,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1236,7 +1236,7 @@
    "ADA SINYAL (uji lanjut biaya)": 1,
    "TIDAK ADA SINYAL": 1,
    "TIDAK UNTUNG NET -> TANPA EDGE": 1,
-   "TANPA EDGE": 38,
+   "TANPA EDGE": 39,
    "?": 10,
    "TIDAK LOLOS (tidak ada net > 0 dengan p <= 0,05)": 2,
    "TANPA MANFAAT": 1,
@@ -1254,11 +1254,11 @@
    "ts": "2026-11-29T00:44:01"
   },
   "ts_awal": "2026-11-29T00:44:01",
-  "ts_akhir": "2026-12-26T11:12:19",
+  "ts_akhir": "2026-12-26T12:43:03",
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 73
+   "total": 74
   },
   "placebo": {
    "lulus": true,
@@ -1271,18 +1271,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-20T16:59:33",
-   "model": null,
-   "skema": "etf_flow_btc_biaya_jujur",
-   "sumber": "mt5_bar_spread_point_0.01",
-   "verdict": "TANPA EDGE",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": "Koreksi biaya BTC: asumsi point 0,001 membuat 0,267 bps; point sebenarnya 0,01 -> bar 2,67 bps, tick 1,41 bps. Dipakai 2,67 (konservatif). E1 net +47,46 bps tap"
-  },
   {
    "ts": "2026-12-20T17:05:48",
    "model": null,
@@ -1450,6 +1438,18 @@
    "dsr": 0.00033398630565312226,
    "net_bps": -2.3220997247455664,
    "catatan": "Kejutan USD high-impact -> XAU M5; entry close bar setelah rilis; horizon 15/30/60/240m; biaya spread nyata; Bonferroni 4 horizon"
+  },
+  {
+   "ts": "2026-12-26T12:43:03",
+   "model": null,
+   "skema": "scalp_m5_xauusd_cent_compounding",
+   "sumber": "mt5_m5 (XAUUSDm proxy; spread XAUUSDc belum terukur)",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": null,
+   "dsr": 0.0,
+   "net_bps": null,
+   "catatan": "Praregistrasi dikunci 26 Des 2026 19:42 WIB sebelum lihat hasil. Varian ber-kill-switch DD 10% berhenti di 41 trade (-10,06%) = TANPA EDGE. Diagnostik tanpa kil"
   }
  ],
  "prasyarat": {
@@ -1477,7 +1477,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 73.0,
+    "nilai": 74.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1504,7 +1504,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0010059468903798052,
+  "dsr": 0.000990305341658726,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

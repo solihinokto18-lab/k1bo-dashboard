@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 20:07:25 WIB"
+  "dibuat_wib": "2026-12-26 20:11:27 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T13:07:28",
+ "dibuat": "2026-12-26T13:11:30",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 75,
+  "total": 76,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1236,7 +1236,7 @@
    "ADA SINYAL (uji lanjut biaya)": 1,
    "TIDAK ADA SINYAL": 1,
    "TIDAK UNTUNG NET -> TANPA EDGE": 1,
-   "TANPA EDGE": 40,
+   "TANPA EDGE": 41,
    "?": 10,
    "TIDAK LOLOS (tidak ada net > 0 dengan p <= 0,05)": 2,
    "TANPA MANFAAT": 1,
@@ -1258,7 +1258,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 75
+   "total": 76
   },
   "placebo": {
    "lulus": true,
@@ -1271,18 +1271,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-20T17:10:30",
-   "model": null,
-   "skema": "atur_d1_tunda_entry",
-   "sumber": "uji_aturan_d1+uji_d1_resolusi",
-   "verdict": "TANPA EDGE",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": "Entry di OPEN bar berikutnya (realistis). Intrabar +12,4 p 0,123 DSR 0,121; close +41,1 p 0,000 DSR 0,954 (artefak: stop intrabar tak pernah kena); M30 path +14"
-  },
   {
    "ts": "2026-12-20T17:14:24",
    "model": null,
@@ -1450,6 +1438,18 @@
    "dsr": 0.0001,
    "net_bps": null,
    "catatan": "Hipotesis H75 (filter biaya) dirumuskan dari aritmetika biaya; ambang 0.05 tunggal, tidak diubah setelah hasil. Mean R membaik -0.1535 -> -0.0645 tetapi tetap n"
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "scalp_m5_xauusd_short_only_oos_2025",
+   "sumber": "mt5_m5 OOS XAUUSDm 2025-07-23..2026-01-31 (proxy; XAUUSDc belum terukur)",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": null,
+   "dsr": 0.003,
+   "net_bps": null,
+   "catatan": "Keunggulan relatif SHORT dari #75 TIDAK bertahan positif di OOS baru: -0.0326R (t=-0.34). Semua varian OOS negatif. Monte Carlo risiko ruin (bootstrap urutan R "
   }
  ],
  "prasyarat": {
@@ -1477,7 +1477,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 75.0,
+    "nilai": 76.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1504,7 +1504,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0009751145092869451,
+  "dsr": 0.0009603556314524697,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

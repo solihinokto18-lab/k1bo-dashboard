@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-27 00:47:52 WIB"
+  "dibuat_wib": "2026-12-27 00:55:24 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T17:47:54",
+ "dibuat": "2026-12-26T17:55:26",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 83,
+  "total": 84,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1248,7 +1248,8 @@
    "GESER (distribusi/mean R beda nyata)": 1,
    "TANPA EDGE (negatif setelah biaya nyata: mean -0,4836R, t=-15,91, PF 0,827, 4/4 fold negatif)": 1,
    "BELUM LOLOS GERBANG EDGE (pilot teknis; backtest 2025-2026 PF 1.87 tetapi in-sample 2019-2024 PF 1.04)": 1,
-   "TANPA EDGE (kandidat terkuat; DSR 0,343 < 0,95)": 1
+   "TANPA EDGE (kandidat terkuat; DSR 0,343 < 0,95)": 1,
+   "TANPA EDGE (veto bertahan di XAU 2016-2026 tetapi DSR 0,374 < 0,95; tanpa sinyal lintas pasar)": 1
   },
   "terbaik": {
    "acc": 0.75,
@@ -1261,7 +1262,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 83
+   "total": 84
   },
   "placebo": {
    "lulus": true,
@@ -1274,18 +1275,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-25T01:32:49",
-   "model": null,
-   "skema": "relative_value_btc_eth",
-   "sumber": "mt5_d1",
-   "verdict": "TANPA EDGE",
-   "lulus": false,
-   "acc": null,
-   "dsr": 0.025363428522262255,
-   "net_bps": 18.490297147241026,
-   "catatan": "BTC/ETH D1 mean reversion z20, biaya 10,11 bps"
-  },
   {
    "ts": "2026-12-26T11:11:27",
    "model": null,
@@ -1453,6 +1442,18 @@
    "dsr": null,
    "net_bps": null,
    "catatan": "AUC arah ~0,50; keunggulan dari regime/payoff bukan arah; 2021 & 2023 negatif; PBO/slippage/swap belum dihitung"
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "robustness_makro_d1",
+   "sumber": "xauusd_d1_2016_2026.csv (3074 bar 2016-11-22..2026-10-16) + xauusd_d1_mt5pc.csv + eurusd/btcusd/usdjpy_d1_mt5pc.csv + FRED/GLD",
+   "verdict": "TANPA EDGE (veto bertahan di XAU 2016-2026 tetapi DSR 0,374 < 0,95; tanpa sinyal lintas pasar)",
+   "lulus": false,
+   "acc": null,
+   "dsr": null,
+   "net_bps": null,
+   "catatan": "sinyal veto tampak khas emas; arah murni tidak bertahan; 16 percobaan baru menaikkan n_trial ke 99"
   }
  ],
  "prasyarat": {
@@ -1480,7 +1481,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 83.0,
+    "nilai": 84.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1507,7 +1508,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0008677593609316414,
+  "dsr": 0.0008558895448579906,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

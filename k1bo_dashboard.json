@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-27 00:55:24 WIB"
+  "dibuat_wib": "2026-12-27 00:55:50 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T17:55:26",
+ "dibuat": "2026-12-26T17:55:53",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,

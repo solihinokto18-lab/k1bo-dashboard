@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 19:59:39 WIB"
+  "dibuat_wib": "2026-12-26 20:07:25 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T12:59:40",
+ "dibuat": "2026-12-26T13:07:28",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 74,
+  "total": 75,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1236,7 +1236,7 @@
    "ADA SINYAL (uji lanjut biaya)": 1,
    "TIDAK ADA SINYAL": 1,
    "TIDAK UNTUNG NET -> TANPA EDGE": 1,
-   "TANPA EDGE": 39,
+   "TANPA EDGE": 40,
    "?": 10,
    "TIDAK LOLOS (tidak ada net > 0 dengan p <= 0,05)": 2,
    "TANPA MANFAAT": 1,
@@ -1258,7 +1258,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 74
+   "total": 75
   },
   "placebo": {
    "lulus": true,
@@ -1271,18 +1271,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-20T17:05:48",
-   "model": null,
-   "skema": "atur_d1_transfer_btc_eth",
-   "sumber": "mt5_btc_eth_d1_2022_2026",
-   "verdict": "TANPA EDGE",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": "Transfer aturan D1 (k=0,5/tp=2,0) ke BTC (biaya 2,67) & ETH (7,44): 9/9 sel positif masing-masing. Mode close: ETH +125,9 bps p 0,007 CI [+46,6,+218,5] DSR 0,58"
-  },
   {
    "ts": "2026-12-20T17:10:30",
    "model": null,
@@ -1450,6 +1438,18 @@
    "dsr": 0.0,
    "net_bps": null,
    "catatan": "Praregistrasi dikunci 26 Des 2026 19:42 WIB sebelum lihat hasil. Varian ber-kill-switch DD 10% berhenti di 41 trade (-10,06%) = TANPA EDGE. Diagnostik tanpa kil"
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "scalp_m5_xauusd_cent_compounding_filter_biaya",
+   "sumber": "mt5_m5 (XAUUSDm proxy; spread XAUUSDc belum terukur)",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": null,
+   "dsr": 0.0001,
+   "net_bps": null,
+   "catatan": "Hipotesis H75 (filter biaya) dirumuskan dari aritmetika biaya; ambang 0.05 tunggal, tidak diubah setelah hasil. Mean R membaik -0.1535 -> -0.0645 tetapi tetap n"
   }
  ],
  "prasyarat": {
@@ -1477,7 +1477,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 74.0,
+    "nilai": 75.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1504,7 +1504,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.000990305341658726,
+  "dsr": 0.0009751145092869451,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

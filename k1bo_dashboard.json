@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 23:57:36 WIB"
+  "dibuat_wib": "2026-12-27 00:05:29 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T16:57:39",
+ "dibuat": "2026-12-26T17:05:31",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 80,
+  "total": 81,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1246,7 +1246,8 @@
    "KANDIDAT LEMAH (gagal Bonferroni 0,005)": 1,
    "GUGUR (holdout tak konfirmasi)": 1,
    "GESER (distribusi/mean R beda nyata)": 1,
-   "TANPA EDGE (negatif setelah biaya nyata: mean -0,4836R, t=-15,91, PF 0,827, 4/4 fold negatif)": 1
+   "TANPA EDGE (negatif setelah biaya nyata: mean -0,4836R, t=-15,91, PF 0,827, 4/4 fold negatif)": 1,
+   "BELUM LOLOS GERBANG EDGE (pilot teknis)": 1
   },
   "terbaik": {
    "acc": 0.75,
@@ -1259,7 +1260,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 80
+   "total": 81
   },
   "placebo": {
    "lulus": true,
@@ -1272,18 +1273,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-25T01:17:30",
-   "model": "hgbm",
-   "skema": "wf",
-   "sumber": "live",
-   "verdict": "TANPA EDGE",
-   "lulus": false,
-   "acc": 0.4875,
-   "dsr": 0.0,
-   "net_bps": null,
-   "catatan": "HistGBM (venv-ml, max_iter=60, depth=3) walk-forward + purge pada 304 fill demo; acc di bawah baseline, AUC<0,5, mean R ambil negatif, DSR~0"
-  },
   {
    "ts": "2026-12-25T01:29:31",
    "model": "logistik",
@@ -1451,6 +1440,18 @@
    "dsr": null,
    "net_bps": null,
    "catatan": "biaya = median spread aktual 2,606 bps (mean 2,888), slippage belum terukur = batas bawah; tidak mengubah putusan trial #60; BTC di demo = cadangan operasional "
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "pilot_onnx_logreg_d1_xauusdm",
+   "sumber": "mt5droid/data/xauusd_d1_mt5pc.csv (2324 bar, 2019-07-01..2026-12-18)",
+   "verdict": "BELUM LOLOS GERBANG EDGE (pilot teknis)",
+   "lulus": false,
+   "acc": null,
+   "dsr": null,
+   "net_bps": null,
+   "catatan": "slippage belum terukur (biaya = batas bawah); kompilasi PC 0 error 0 warning; tester MCP tertunda cache program; belum dipasang demo"
   }
  ],
  "prasyarat": {
@@ -1478,7 +1479,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 80.0,
+    "nilai": 81.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1505,7 +1506,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0009052985571186833,
+  "dsr": 0.0008924512836652188,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

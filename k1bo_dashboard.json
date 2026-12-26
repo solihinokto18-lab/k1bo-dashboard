@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-27 00:40:23 WIB"
+  "dibuat_wib": "2026-12-27 00:47:52 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T17:40:25",
+ "dibuat": "2026-12-26T17:47:54",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 82,
+  "total": 83,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1247,7 +1247,8 @@
    "GUGUR (holdout tak konfirmasi)": 1,
    "GESER (distribusi/mean R beda nyata)": 1,
    "TANPA EDGE (negatif setelah biaya nyata: mean -0,4836R, t=-15,91, PF 0,827, 4/4 fold negatif)": 1,
-   "BELUM LOLOS GERBANG EDGE (pilot teknis; backtest 2025-2026 PF 1.87 tetapi in-sample 2019-2024 PF 1.04)": 1
+   "BELUM LOLOS GERBANG EDGE (pilot teknis; backtest 2025-2026 PF 1.87 tetapi in-sample 2019-2024 PF 1.04)": 1,
+   "TANPA EDGE (kandidat terkuat; DSR 0,343 < 0,95)": 1
   },
   "terbaik": {
    "acc": 0.75,
@@ -1260,7 +1261,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 82
+   "total": 83
   },
   "placebo": {
    "lulus": true,
@@ -1273,18 +1274,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-25T01:32:25",
-   "model": "logistik",
-   "skema": "lintas_aset_harian",
-   "sumber": "FRED+mt5_d1",
-   "verdict": "TANPA EDGE",
-   "lulus": false,
-   "acc": 0.5140625,
-   "dsr": 0.2595666422114268,
-   "net_bps": null,
-   "catatan": "FRED lag-1 daily changes -> XAU D1 long-only; biaya 0,55 bps; intraday belum terukur"
-  },
   {
    "ts": "2026-12-25T01:32:49",
    "model": null,
@@ -1452,6 +1441,18 @@
    "dsr": null,
    "net_bps": null,
    "catatan": "model tidak punya daya prediksi OOS (AUC ~0.50); 2021 & 2023 negatif, 2025-2026 positif (tren emas); PBO/slippage/swap belum dihitung"
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "walkforward_makro_d1_xauusdm",
+   "sumber": "mt5droid/data/xauusd_d1_mt5pc.csv (2324 bar 2019-07-01..2026-12-18) + FRED/GLD di mt5droid/data",
+   "verdict": "TANPA EDGE (kandidat terkuat; DSR 0,343 < 0,95)",
+   "lulus": false,
+   "acc": null,
+   "dsr": null,
+   "net_bps": null,
+   "catatan": "AUC arah ~0,50; keunggulan dari regime/payoff bukan arah; 2021 & 2023 negatif; PBO/slippage/swap belum dihitung"
   }
  ],
  "prasyarat": {
@@ -1479,7 +1480,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 82.0,
+    "nilai": 83.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1506,7 +1507,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0008799425193320998,
+  "dsr": 0.0008677593609316414,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

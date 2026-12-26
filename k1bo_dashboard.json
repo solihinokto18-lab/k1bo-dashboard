@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 20:14:40 WIB"
+  "dibuat_wib": "2026-12-26 20:20:03 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T13:14:42",
+ "dibuat": "2026-12-26T13:20:06",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 76,
+  "total": 77,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1236,7 +1236,7 @@
    "ADA SINYAL (uji lanjut biaya)": 1,
    "TIDAK ADA SINYAL": 1,
    "TIDAK UNTUNG NET -> TANPA EDGE": 1,
-   "TANPA EDGE": 41,
+   "TANPA EDGE": 42,
    "?": 10,
    "TIDAK LOLOS (tidak ada net > 0 dengan p <= 0,05)": 2,
    "TANPA MANFAAT": 1,
@@ -1258,7 +1258,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 76
+   "total": 77
   },
   "placebo": {
    "lulus": true,
@@ -1271,18 +1271,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-20T17:14:24",
-   "model": null,
-   "skema": "atur_d1_transfer_fx",
-   "sumber": "mt5_fx_d1_2020_2026",
-   "verdict": "TANPA EDGE",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": "Transfer aturan D1 (delayed entry) ke FX: EURUSD +9,2 bps p 0,036 CI memuat nol DSR 0,302; USDJPY +10,9 bps p 0,042 CI [-1,05,+22,65] DSR 0,258. Pola sama linta"
-  },
   {
    "ts": "2026-12-25T01:13:41",
    "model": "logistik",
@@ -1450,6 +1438,18 @@
    "dsr": 0.003,
    "net_bps": null,
    "catatan": "Keunggulan relatif SHORT dari #75 TIDAK bertahan positif di OOS baru: -0.0326R (t=-0.34). Semua varian OOS negatif. Monte Carlo risiko ruin (bootstrap urutan R "
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "scalp_m5_btcusdm_24jam",
+   "sumber": "mt5_m5 BTCUSDm 2026-01-13..2026-12-26 (100.000 bar, spread aktual rata $11,57)",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": null,
+   "dsr": 0.0002,
+   "net_bps": null,
+   "catatan": "BTCUSDm 24/7 dengan aturan sama TANPA EDGE (-0.0637R). Sesi 08-20 UTC + filter memberi mean +0.0111R tetapi t=0.18, PF 1.019, DSR 0.0124, p_perm 1.0 -> tidak si"
   }
  ],
  "prasyarat": {
@@ -1477,7 +1477,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 76.0,
+    "nilai": 77.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1504,7 +1504,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0009603556314524697,
+  "dsr": 0.0009460109606549416,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

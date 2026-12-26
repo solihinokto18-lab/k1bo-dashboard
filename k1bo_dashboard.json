@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 21:15:03 WIB"
+  "dibuat_wib": "2026-12-26 21:23:14 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T14:15:05",
+ "dibuat": "2026-12-26T14:23:16",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 78,
+  "total": 79,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1245,7 +1245,8 @@
    "KANDIDAT KUAT (belum edge: DSR<0,95)": 1,
    "KANDIDAT LEMAH (gagal Bonferroni 0,005)": 1,
    "GUGUR (holdout tak konfirmasi)": 1,
-   "GESER (distribusi/mean R beda nyata)": 1
+   "GESER (distribusi/mean R beda nyata)": 1,
+   "TANPA EDGE (gerbang penuh belum lengkap: PBO, OOS, swap, slippage nyata belum terukur) — kandidat menarik untuk demo forward, BUKAN klaim edge": 1
   },
   "terbaik": {
    "acc": 0.75,
@@ -1258,7 +1259,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 78
+   "total": 79
   },
   "placebo": {
    "lulus": true,
@@ -1271,18 +1272,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-25T01:15:50",
-   "model": null,
-   "skema": "transfer_demo",
-   "sumber": null,
-   "verdict": "GESER (distribusi/mean R beda nyata)",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": ""
-  },
   {
    "ts": "2026-12-25T01:16:12",
    "model": null,
@@ -1450,6 +1439,18 @@
    "dsr": 0.0001,
    "net_bps": null,
    "catatan": "Biaya spread+slip $0,265/flip vs edge kotor tanpa biaya hanya +$0,0084/flip (t=0,82) -> rugi struktural 30x biaya. Simulasi dibuat dalam uji/uji_follow_m1.py; d"
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "follow_scalper_m1_btcusdm",
+   "sumber": "mt5_m1 BTCUSDm 2026-10-18..2026-12-26 (100.000 bar, spread seragam 640 pt = $6,45)",
+   "verdict": "TANPA EDGE (gerbang penuh belum lengkap: PBO, OOS, swap, slippage nyata belum terukur) — kandidat menarik untuk demo forward, BUKAN klaim edge",
+   "lulus": false,
+   "acc": null,
+   "dsr": 1.0,
+   "net_bps": null,
+   "catatan": "LOLOS gerbang dasar: t=9,78, p blok-tanda=0,0002, DSR 1,0, block-bootstrap CI [0,2385;0,3577], 4/4 fold positif (0,319/0,303/0,455/0,112), PF 1,131. Risiko rezi"
   }
  ],
  "prasyarat": {
@@ -1477,7 +1478,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 78.0,
+    "nilai": 79.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1504,7 +1505,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0009320636966020923,
+  "dsr": 0.0009184979243356262,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

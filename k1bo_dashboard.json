@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 01:19:44 WIB"
+  "dibuat_wib": "2026-12-26 18:17:18 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-25T18:19:46",
+ "dibuat": "2026-12-26T11:17:21",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1184,7 +1184,7 @@
    "BTCUSD": 41
   },
   "fill_berlabel": 304,
-  "fill_layak_ml": 147,
+  "fill_layak_ml": 154,
   "rentang": [
    "2026-09-07 03:05:00",
    "2026-12-24T13:15:20"
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 69,
+  "total": 73,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1236,7 +1236,7 @@
    "ADA SINYAL (uji lanjut biaya)": 1,
    "TIDAK ADA SINYAL": 1,
    "TIDAK UNTUNG NET -> TANPA EDGE": 1,
-   "TANPA EDGE": 34,
+   "TANPA EDGE": 38,
    "?": 10,
    "TIDAK LOLOS (tidak ada net > 0 dengan p <= 0,05)": 2,
    "TANPA MANFAAT": 1,
@@ -1254,11 +1254,11 @@
    "ts": "2026-11-29T00:44:01"
   },
   "ts_awal": "2026-11-29T00:44:01",
-  "ts_akhir": "2026-12-25T01:32:49",
+  "ts_akhir": "2026-12-26T11:12:19",
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 69
+   "total": 73
   },
   "placebo": {
    "lulus": true,
@@ -1271,54 +1271,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-20T16:42:53",
-   "model": null,
-   "skema": "aturan_barrier_cusum",
-   "sumber": "mt5pc_d1_2019_2026",
-   "verdict": "TANPA EDGE",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": "D1 XAU kini 2323 bar (2019-07..2026-12, sebelumnya cuma 606 bar 2025-2026): 9/9 sel positif, net +9..+25 bps, t<=2,02, p-geser 0,29-0,84, PBO 0,271>0,20. Kandid"
-  },
-  {
-   "ts": "2026-12-20T16:44:26",
-   "model": null,
-   "skema": "atur_d1_verifikasi_ketat",
-   "sumber": "uji_aturan_d1.py",
-   "verdict": "TANPA EDGE",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": "Placebo tanda + CI blok + DSR(N=55) + OOS70/30. Intrabar gagal (p 0,089, CI bawah -3,31, DSR 0,177); close lolos p & CI tapi DSR 0,881<0,95. KANDIDAT KUAT, buka"
-  },
-  {
-   "ts": "2026-12-20T16:59:33",
-   "model": null,
-   "skema": "kalender_usd_xau",
-   "sumber": "mt5_economic_calendar",
-   "verdict": "TANPA EDGE",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": "39 event USD high-impact, 3214 nilai 2019-07..2026-12 (3044 kejutan !=0). Arah ditetapkan sebelum uji: aktual>forecast -> SHORT XAU. t 0,12-0,25; CI memuat nol;"
-  },
-  {
-   "ts": "2026-12-20T16:59:33",
-   "model": null,
-   "skema": "atur_d1_resolusi_m30",
-   "sumber": "mt5_m30_2019_2026",
-   "verdict": "TANPA EDGE",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": "Trade D1 sama (397) di-resolve dgn bar M30 (88304 bar 2019-07..2026-12); SL menang bila seri. tp=140 sl=222 waktu=34. Net +21,4 bps, p 0,020, CI bawah +2,4 bps,"
-  },
   {
    "ts": "2026-12-20T16:59:33",
    "model": null,
@@ -1450,6 +1402,54 @@
    "dsr": 0.025363428522262255,
    "net_bps": 18.490297147241026,
    "catatan": "BTC/ETH D1 mean reversion z20, biaya 10,11 bps"
+  },
+  {
+   "ts": "2026-12-26T11:11:27",
+   "model": null,
+   "skema": "order_flow_tick_m1",
+   "sumber": "mt5_tick",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": 0.5055524033395477,
+   "dsr": 0.0,
+   "net_bps": -0.5438227963265504,
+   "catatan": "tick bid/ask XAUUSDm 24 Nov-24 Des 2026 -> M1; fitur tick-rule imbalance, frekuensi, spread; biaya spread nyata per menit; tanpa volume/DOM"
+  },
+  {
+   "ts": "2026-12-26T11:11:33",
+   "model": null,
+   "skema": "relative_value_btc_eth_m5",
+   "sumber": "mt5_m5",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": null,
+   "dsr": 0.0,
+   "net_bps": -7.0304983875698035,
+   "catatan": "BTC/ETH M5 mean reversion z120 ambang 2,0 hold 12 bar; biaya spread M5 nyata kedua kaki"
+  },
+  {
+   "ts": "2026-12-26T11:12:15",
+   "model": null,
+   "skema": "lintas_aset_intraday_m5",
+   "sumber": "mt5_m5",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": 0.5206173421300659,
+   "dsr": 0.009035025203887437,
+   "net_bps": 0.014190462679898942,
+   "catatan": "EURUSD/USDJPY M5 lag 1-3 -> arah XAU M5 H=3; biaya spread XAU M5 nyata; tanpa data tick"
+  },
+  {
+   "ts": "2026-12-26T11:12:19",
+   "model": null,
+   "skema": "kalender_usd_intraday",
+   "sumber": "mt5_m5+kalender",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": null,
+   "dsr": 0.00033398630565312226,
+   "net_bps": -2.3220997247455664,
+   "catatan": "Kejutan USD high-impact -> XAU M5; entry close bar setelah rilis; horizon 15/30/60/240m; biaya spread nyata; Bonferroni 4 horizon"
   }
  ],
  "prasyarat": {
@@ -1477,7 +1477,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 69.0,
+    "nilai": 73.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1504,7 +1504,7 @@
   "acc": 0.7034883720930233,
   "acc_baseline": 0.7245639534883721,
   "auc": 0.4658513799975123,
-  "dsr": 0.0003046963019004423,
+  "dsr": 0.0002840585547946861,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

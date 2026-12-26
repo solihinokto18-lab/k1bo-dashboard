@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-27 00:10:15 WIB"
+  "dibuat_wib": "2026-12-27 00:26:45 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T17:10:18",
+ "dibuat": "2026-12-26T17:26:48",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1247,7 +1247,7 @@
    "GUGUR (holdout tak konfirmasi)": 1,
    "GESER (distribusi/mean R beda nyata)": 1,
    "TANPA EDGE (negatif setelah biaya nyata: mean -0,4836R, t=-15,91, PF 0,827, 4/4 fold negatif)": 1,
-   "BELUM LOLOS GERBANG EDGE (pilot teknis)": 1
+   "BELUM LOLOS GERBANG EDGE (pilot teknis; backtest 2025-2026 PF 1.87 tetapi in-sample 2019-2024 PF 1.04)": 1
   },
   "terbaik": {
    "acc": 0.75,
@@ -1446,12 +1446,12 @@
    "model": null,
    "skema": "pilot_onnx_logreg_d1_xauusdm",
    "sumber": "mt5droid/data/xauusd_d1_mt5pc.csv (2324 bar, 2019-07-01..2026-12-18)",
-   "verdict": "BELUM LOLOS GERBANG EDGE (pilot teknis)",
+   "verdict": "BELUM LOLOS GERBANG EDGE (pilot teknis; backtest 2025-2026 PF 1.87 tetapi in-sample 2019-2024 PF 1.04)",
    "lulus": false,
    "acc": null,
    "dsr": null,
    "net_bps": null,
-   "catatan": "slippage belum terukur (biaya = batas bawah); kompilasi PC 0 error 0 warning; tester MCP tertunda cache program; belum dipasang demo"
+   "catatan": "slippage belum terukur (biaya = batas bawah); kompilasi PC 0 error 0 warning; tester MCP tertunda cache program; belum dipasang demo; backtest Strategy Tester P"
   }
  ],
  "prasyarat": {

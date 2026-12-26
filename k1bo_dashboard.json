@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-26 23:33:19 WIB"
+  "dibuat_wib": "2026-12-26 23:46:29 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T16:33:22",
+ "dibuat": "2026-12-26T16:46:31",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 79,
+  "total": 80,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1236,7 +1236,7 @@
    "ADA SINYAL (uji lanjut biaya)": 1,
    "TIDAK ADA SINYAL": 1,
    "TIDAK UNTUNG NET -> TANPA EDGE": 1,
-   "TANPA EDGE": 43,
+   "TANPA EDGE": 44,
    "?": 10,
    "TIDAK LOLOS (tidak ada net > 0 dengan p <= 0,05)": 2,
    "TANPA MANFAAT": 1,
@@ -1259,7 +1259,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 79
+   "total": 80
   },
   "placebo": {
    "lulus": true,
@@ -1272,18 +1272,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-25T01:16:12",
-   "model": null,
-   "skema": "banding_ml",
-   "sumber": null,
-   "verdict": "TIDAK LOLOS (tidak ada net > 0 dengan p <= 0,05)",
-   "lulus": null,
-   "acc": null,
-   "dsr": null,
-   "net_bps": null,
-   "catatan": ""
-  },
   {
    "ts": "2026-12-25T01:17:30",
    "model": "hgbm",
@@ -1451,6 +1439,18 @@
    "dsr": 0.0,
    "net_bps": null,
    "catatan": "KOREKSI 22:00 WIB (cross-check Hermes): bug point BTC 0,001 -> 0,01; biaya spread 10x terlalu kecil. Angka lama +0,2973R/PF 1,131/DSR 1,0 DICABUT. Dengan biaya "
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "d1_cusum_tunda_entry_btcusdm_cadangan",
+   "sumber": "mt5droid/data/btcusd_d1_mt5pc.csv (1456 bar, 2022-12-24..2026-12-18)",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": null,
+   "dsr": null,
+   "net_bps": null,
+   "catatan": "biaya = median spread aktual 2,606 bps (mean 2,888), slippage belum terukur = batas bawah; tidak mengubah putusan trial #60; BTC di demo = cadangan operasional "
   }
  ],
  "prasyarat": {
@@ -1478,7 +1478,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 79.0,
+    "nilai": 80.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1505,7 +1505,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0009184979243356262,
+  "dsr": 0.0009052985571186833,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

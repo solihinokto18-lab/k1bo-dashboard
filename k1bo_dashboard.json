@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-27 00:32:04 WIB"
+  "dibuat_wib": "2026-12-27 00:40:23 WIB"
  },
  "insight": {
   "metrics": {
@@ -1163,7 +1163,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-26T17:32:07",
+ "dibuat": "2026-12-26T17:40:25",
  "dataset": {
   "n": 1730,
   "berlabel": 1721,
@@ -1227,7 +1227,7 @@
   "ada_file": true
  },
  "riset": {
-  "total": 81,
+  "total": 82,
   "lulus": 0,
   "verdict": {
    "SAMPEL KURANG": 6,
@@ -1236,7 +1236,7 @@
    "ADA SINYAL (uji lanjut biaya)": 1,
    "TIDAK ADA SINYAL": 1,
    "TIDAK UNTUNG NET -> TANPA EDGE": 1,
-   "TANPA EDGE": 44,
+   "TANPA EDGE": 45,
    "?": 10,
    "TIDAK LOLOS (tidak ada net > 0 dengan p <= 0,05)": 2,
    "TANPA MANFAAT": 1,
@@ -1260,7 +1260,7 @@
   "edge": {
    "status": "TANPA EDGE",
    "lulus_dsr": 0,
-   "total": 81
+   "total": 82
   },
   "placebo": {
    "lulus": true,
@@ -1273,18 +1273,6 @@
   }
  },
  "trials_tabel": [
-  {
-   "ts": "2026-12-25T01:29:31",
-   "model": "logistik",
-   "skema": "konteks_entry",
-   "sumber": "live",
-   "verdict": "TANPA EDGE",
-   "lulus": false,
-   "acc": 0.5791666666666667,
-   "dsr": 0.15290531573660926,
-   "net_bps": null,
-   "catatan": ""
-  },
   {
    "ts": "2026-12-25T01:32:25",
    "model": "logistik",
@@ -1452,6 +1440,18 @@
    "dsr": null,
    "net_bps": null,
    "catatan": "slippage belum terukur (biaya = batas bawah); kompilasi PC 0 error 0 warning; tester MCP tertunda cache program; belum dipasang demo; backtest Strategy Tester P"
+  },
+  {
+   "ts": null,
+   "model": null,
+   "skema": "walkforward_d1_onnx_k1boea_xauusdm",
+   "sumber": "mt5droid/data/xauusd_d1_mt5pc.csv (2324 bar, 2019-07-01..2026-12-18)",
+   "verdict": "TANPA EDGE",
+   "lulus": false,
+   "acc": null,
+   "dsr": null,
+   "net_bps": null,
+   "catatan": "model tidak punya daya prediksi OOS (AUC ~0.50); 2021 & 2023 negatif, 2025-2026 positif (tren emas); PBO/slippage/swap belum dihitung"
   }
  ],
  "prasyarat": {
@@ -1479,7 +1479,7 @@
    },
    {
     "nama": "ledger percobaan (N DSR)",
-    "nilai": 81.0,
+    "nilai": 82.0,
     "ambang": 1,
     "ok": true,
     "catatan": "agar N di DSR jujur"
@@ -1506,7 +1506,7 @@
   "acc": 0.7049418604651163,
   "acc_baseline": 0.7231104651162791,
   "auc": 0.4708977960669489,
-  "dsr": 0.0008924512836652188,
+  "dsr": 0.0008799425193320998,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {

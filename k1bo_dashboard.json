@@ -8,30 +8,30 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2026-12-28 03:49:28 WIB"
+  "dibuat_wib": "2026-12-29 05:06:42 WIB"
  },
  "insight": {
   "metrics": {
-   "n_rows": 319,
-   "n_closed": 311,
-   "n_open": 0,
+   "n_rows": 321,
+   "n_closed": 312,
+   "n_open": 1,
    "n_void": 8,
    "n_wins": 122,
-   "n_losses": 188,
+   "n_losses": 189,
    "n_flat": 1,
-   "win_rate": 39.228295819935695,
-   "pnl_idr": -10715145.749999996,
+   "win_rate": 39.1025641025641,
+   "pnl_idr": -10787505.749999996,
    "gross_win_idr": 10139373.500000002,
-   "gross_loss_idr": 20854519.249999996,
-   "profit_factor": 0.48619550412316526,
-   "expectancy_idr": -34453.844855305455,
-   "expectancy_r": -0.07621300761124056,
+   "gross_loss_idr": 20926879.249999996,
+   "profit_factor": 0.48451435968408924,
+   "expectancy_idr": -34575.33894230768,
+   "expectancy_r": -0.07863208584163041,
    "best_r": 3.461875547765118,
    "worst_r": -3.489256914001332,
    "commission_idr": 5964.0,
    "slippage_idr": 72953.9999999979,
    "slippage_known": 1,
-   "slippage_missing": 310,
+   "slippage_missing": 311,
    "mae_r_avg": 2.217730150998608,
    "mfe_r_avg": 1.8981977593767088,
    "small_sample": false,
@@ -39,7 +39,7 @@
   },
   "rentang": {
    "awal": "2026-11-18",
-   "akhir": "2026-12-27"
+   "akhir": "2026-12-28"
   },
   "per_sesi": {
    "asia": {
@@ -121,26 +121,26 @@
     "sample_note": ""
    },
    "us": {
-    "n_rows": 99,
-    "n_closed": 99,
+    "n_rows": 100,
+    "n_closed": 100,
     "n_open": 0,
     "n_void": 0,
     "n_wins": 43,
-    "n_losses": 56,
+    "n_losses": 57,
     "n_flat": 0,
-    "win_rate": 43.43434343434344,
-    "pnl_idr": -8070424.140000001,
+    "win_rate": 43.0,
+    "pnl_idr": -8142784.140000001,
     "gross_win_idr": 3510627.87,
-    "gross_loss_idr": 11581052.010000002,
-    "profit_factor": 0.30313548950204566,
-    "expectancy_idr": -81519.43575757576,
-    "expectancy_r": 0.047523769248013006,
+    "gross_loss_idr": 11653412.010000002,
+    "profit_factor": 0.3012532181122119,
+    "expectancy_idr": -81427.8414,
+    "expectancy_r": 0.03784322624378655,
     "best_r": 2.6989297347602097,
     "worst_r": -1.2665541259847715,
     "commission_idr": 0,
     "slippage_idr": null,
     "slippage_known": 0,
-    "slippage_missing": 99,
+    "slippage_missing": 100,
     "mae_r_avg": null,
     "mfe_r_avg": null,
     "small_sample": false,
@@ -175,26 +175,26 @@
     "sample_note": ""
    },
    "XAUUSD": {
-    "n_rows": 267,
-    "n_closed": 267,
+    "n_rows": 268,
+    "n_closed": 268,
     "n_open": 0,
     "n_void": 0,
     "n_wins": 100,
-    "n_losses": 166,
+    "n_losses": 167,
     "n_flat": 1,
-    "win_rate": 37.453183520599254,
-    "pnl_idr": -10642827.529999996,
+    "win_rate": 37.3134328358209,
+    "pnl_idr": -10715187.529999996,
     "gross_win_idr": 9755320.050000003,
-    "gross_loss_idr": 20398147.58,
-    "profit_factor": 0.47824539026107016,
-    "expectancy_idr": -39860.77726591759,
-    "expectancy_r": -0.07619700804320823,
+    "gross_loss_idr": 20470507.58,
+    "profit_factor": 0.47655486860184654,
+    "expectancy_idr": -39982.04302238805,
+    "expectancy_r": -0.07904361816799639,
     "best_r": 3.461875547765118,
     "worst_r": -3.489256914001332,
     "commission_idr": 5964.0,
     "slippage_idr": 72953.9999999979,
     "slippage_known": 1,
-    "slippage_missing": 266,
+    "slippage_missing": 267,
     "mae_r_avg": 2.217730150998608,
     "mfe_r_avg": 1.8981977593767088,
     "small_sample": false,
@@ -229,26 +229,26 @@
     "sample_note": ""
    },
    "sell": {
-    "n_rows": 157,
-    "n_closed": 157,
+    "n_rows": 158,
+    "n_closed": 158,
     "n_open": 0,
     "n_void": 0,
     "n_wins": 55,
-    "n_losses": 101,
+    "n_losses": 102,
     "n_flat": 1,
-    "win_rate": 35.03184713375796,
-    "pnl_idr": -12371135.64,
+    "win_rate": 34.810126582278485,
+    "pnl_idr": -12443495.64,
     "gross_win_idr": 3393777.5,
-    "gross_loss_idr": 15764913.14,
-    "profit_factor": 0.21527410077439854,
-    "expectancy_idr": -78797.04229299363,
-    "expectancy_r": -0.1906460930327907,
+    "gross_loss_idr": 15837273.14,
+    "profit_factor": 0.21429052021767428,
+    "expectancy_idr": -78756.30151898734,
+    "expectancy_r": -0.19460847194000852,
     "best_r": 2.6537024325133003,
     "worst_r": -1.8803911564616775,
     "commission_idr": 1988.0,
     "slippage_idr": null,
     "slippage_known": 0,
-    "slippage_missing": 157,
+    "slippage_missing": 158,
     "mae_r_avg": null,
     "mfe_r_avg": null,
     "small_sample": false,
@@ -256,32 +256,6 @@
    }
   },
   "per_hari": {
-   "2026-12-15": {
-    "n_rows": 18,
-    "n_closed": 18,
-    "n_open": 0,
-    "n_void": 0,
-    "n_wins": 11,
-    "n_losses": 7,
-    "n_flat": 0,
-    "win_rate": 61.111111111111114,
-    "pnl_idr": 237778.01,
-    "gross_win_idr": 759246.89,
-    "gross_loss_idr": 521468.88,
-    "profit_factor": 1.4559773729929963,
-    "expectancy_idr": 13209.889444444445,
-    "expectancy_r": 0.025082945921710353,
-    "best_r": 1.2155469422911864,
-    "worst_r": -1.0005750431282159,
-    "commission_idr": 0,
-    "slippage_idr": null,
-    "slippage_known": 0,
-    "slippage_missing": 18,
-    "mae_r_avg": null,
-    "mfe_r_avg": null,
-    "small_sample": true,
-    "sample_note": "sampel 18 trade < 20: belum bisa disimpulkan"
-   },
    "2026-12-16": {
     "n_rows": 23,
     "n_closed": 23,
@@ -515,6 +489,32 @@
     "mfe_r_avg": null,
     "small_sample": true,
     "sample_note": "sampel 3 trade < 20: belum bisa disimpulkan"
+   },
+   "2026-12-28": {
+    "n_rows": 1,
+    "n_closed": 1,
+    "n_open": 0,
+    "n_void": 0,
+    "n_wins": 0,
+    "n_losses": 1,
+    "n_flat": 0,
+    "win_rate": 0.0,
+    "pnl_idr": -72360.0,
+    "gross_win_idr": 0,
+    "gross_loss_idr": 72360.0,
+    "profit_factor": 0.0,
+    "expectancy_idr": -72360.0,
+    "expectancy_r": -0.7850029291154624,
+    "best_r": -0.7850029291154624,
+    "worst_r": -0.7850029291154624,
+    "commission_idr": 0,
+    "slippage_idr": null,
+    "slippage_known": 0,
+    "slippage_missing": 1,
+    "mae_r_avg": null,
+    "mfe_r_avg": null,
+    "small_sample": true,
+    "sample_note": "sampel 1 trade < 20: belum bisa disimpulkan"
    }
   },
   "per_hari_semua": {
@@ -1141,44 +1141,70 @@
     "mfe_r_avg": null,
     "small_sample": true,
     "sample_note": "sampel 3 trade < 20: belum bisa disimpulkan"
+   },
+   "2026-12-28": {
+    "n_rows": 1,
+    "n_closed": 1,
+    "n_open": 0,
+    "n_void": 0,
+    "n_wins": 0,
+    "n_losses": 1,
+    "n_flat": 0,
+    "win_rate": 0.0,
+    "pnl_idr": -72360.0,
+    "gross_win_idr": 0,
+    "gross_loss_idr": 72360.0,
+    "profit_factor": 0.0,
+    "expectancy_idr": -72360.0,
+    "expectancy_r": -0.7850029291154624,
+    "best_r": -0.7850029291154624,
+    "worst_r": -0.7850029291154624,
+    "commission_idr": 0,
+    "slippage_idr": null,
+    "slippage_known": 0,
+    "slippage_missing": 1,
+    "mae_r_avg": null,
+    "mfe_r_avg": null,
+    "small_sample": true,
+    "sample_note": "sampel 1 trade < 20: belum bisa disimpulkan"
    }
   },
-  "pegangan_median_min": 8.433333333333334,
+  "pegangan_median_min": 8.466666666666667,
   "kelengkapan": {
-   "jumlah": 319,
+   "jumlah": 321,
    "entry_ts": {
-    "terukur": 319,
-    "total": 319,
+    "terukur": 321,
+    "total": 321,
     "pct": 100.0
    },
    "exit_ts": {
-    "terukur": 319,
-    "total": 319,
-    "pct": 100.0
+    "terukur": 320,
+    "total": 321,
+    "pct": 99.7
    },
    "pnl": {
-    "terukur": 311,
-    "total": 311,
+    "terukur": 312,
+    "total": 312,
     "pct": 100.0
    },
    "r": {
-    "terukur": 292,
-    "total": 311,
+    "terukur": 293,
+    "total": 312,
     "pct": 93.9
    },
    "slippage": {
     "terukur": 2,
-    "total": 311,
+    "total": 312,
     "pct": 0.6
    },
    "exit_price": {
-    "terukur": 304,
-    "total": 311,
-    "pct": 97.7
+    "terukur": 305,
+    "total": 312,
+    "pct": 97.8
    },
    "planned_risk": {
-    "terukur": 310,
-    "total": 311,
+    "terukur": 311,
+    "total": 312,
     "pct": 99.7
    }
   },
@@ -1189,38 +1215,38 @@
   }
  },
  "versi": 2,
- "dibuat": "2026-12-27T20:49:31",
+ "dibuat": "2026-12-28T22:06:51",
  "dataset": {
-  "n": 1733,
-  "berlabel": 1724,
+  "n": 1735,
+  "berlabel": 1725,
   "menang": 474,
-  "kalah": 1250,
-  "win_rate": 27.49,
+  "kalah": 1251,
+  "win_rate": 27.48,
   "per_sumber": {
    "backtest": 1414,
-   "live": 319
+   "live": 321
   },
   "per_mode": {
    "backtest": 1414,
    "paper": 3,
-   "demo": 316
+   "demo": 318
   },
   "per_symbol": {
-   "XAUUSD": 1689,
+   "XAUUSD": 1691,
    "BTCUSD": 44
   },
-  "fill_berlabel": 307,
-  "fill_layak_ml": 172,
+  "fill_berlabel": 308,
+  "fill_layak_ml": 173,
   "rentang": [
    "2026-09-07 03:05:00",
-   "2026-12-27T20:38:24"
+   "2026-12-28T19:28:11"
   ],
   "cukup": true,
   "ambang": 300,
   "ambang_screening": 60,
   "screening_cukup": true,
   "laju": {
-   "total": 307,
+   "total": 308,
    "ambang": 60,
    "sisa": 0,
    "per_hari": {
@@ -1245,10 +1271,11 @@
     "2026-12-22": 8,
     "2026-12-23": 29,
     "2026-12-24": 61,
-    "2026-12-27": 3
+    "2026-12-27": 3,
+    "2026-12-28": 1
    },
-   "rata": 9.029,
-   "proyeksi": "2026-12-27",
+   "rata": 8.8,
+   "proyeksi": "2026-12-28",
    "catatan": "proyeksi = tanggal label terakhir + sisa/rata; bukan janji"
   },
   "ada_file": true
@@ -1487,7 +1514,7 @@
   "items": [
    {
     "nama": "label fill demo/live",
-    "nilai": 307.0,
+    "nilai": 308.0,
     "ambang": 300,
     "ok": true,
     "catatan": "latih model baru setelah cukup"
@@ -1532,20 +1559,20 @@
  },
  "ml_status": {
   "model": "logistik",
-  "acc": 0.7049418604651163,
-  "acc_baseline": 0.7231104651162791,
-  "auc": 0.4708977960669489,
+  "acc": 0.7043478260869566,
+  "acc_baseline": 0.722463768115942,
+  "auc": 0.4695339281552228,
   "dsr": 0.0008443214082466954,
   "dsr_lulus": false,
   "verdict": "TANPA EDGE",
   "veto": {
-   "n": 1376,
-   "n_veto": 1283,
-   "r_ambil": -0.05920774563953488
+   "n": 1380,
+   "n_veto": 1287,
+   "r_ambil": -0.05903724855072463
   },
   "drift": {
    "fitur": "rr",
-   "psi": 1.1287919155942303,
+   "psi": 1.127363004353485,
    "ada": true
   }
  },
@@ -1610,12 +1637,12 @@
    "daily_loss_pct_saldo": null,
    "drawdown_pct": null,
    "trades_today": 0,
-   "consecutive_losses": 2,
-   "last_loss_ts": 1798404285.0,
+   "consecutive_losses": 3,
+   "last_loss_ts": 1798485961.0,
    "open_risk_pct": null,
    "spread_pct": null,
    "balance_idr": null,
-   "peak_balance_idr": 10445783.14,
+   "peak_balance_idr": 614.32,
    "hypothetical": false,
    "source": "audit.jsonl + assistant_journal.jsonl + k1bo.db"
   },
@@ -1756,153 +1783,156 @@
  ],
  "audit": [
   {
-   "ts": "2026-12-27T19:43:18",
-   "action": "market_check",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T19:47:57",
-   "action": "koneksi_mt5",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T19:52:01",
-   "action": "koneksi_mt5",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T19:52:50",
-   "action": "koneksi_mt5",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T19:54:40",
-   "action": "koneksi_mt5",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T19:56:30",
-   "action": "koneksi_mt5",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T19:58:13",
-   "action": "koneksi_mt5",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T20:01:56",
-   "action": "landscape_paksa",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T20:03:19",
-   "action": "koneksi_mt5",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T20:05:16",
-   "action": "market_check",
-   "ok": false
-  },
-  {
-   "ts": "2026-12-27T20:05:48",
-   "action": "market_check",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T20:09:56",
-   "action": "modify",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T20:09:56",
+   "ts": "2026-12-28T19:06:16",
    "action": "trail",
    "ok": true
   },
   {
-   "ts": "2026-12-27T20:11:46",
-   "action": "modify",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T20:11:46",
-   "action": "trail",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T20:23:51",
+   "ts": "2026-12-28T19:17:49",
    "action": "landscape_paksa",
    "ok": true
   },
   {
-   "ts": "2026-12-27T20:26:40",
-   "action": "landscape_paksa",
-   "ok": true
-  },
-  {
-   "ts": "2026-12-27T20:29:44",
-   "action": "market_check",
-   "ok": false
-  },
-  {
-   "ts": "2026-12-27T20:30:07",
+   "ts": "2026-12-28T19:21:23",
    "action": "market_check",
    "ok": true
   },
   {
-   "ts": "2026-12-27T20:36:32",
+   "ts": "2026-12-28T19:26:45",
    "action": "risk_total",
    "ok": true
   },
   {
-   "ts": "2026-12-27T20:38:00",
+   "ts": "2026-12-28T19:27:55",
    "action": "order",
    "ok": true
   },
   {
-   "ts": "2026-12-27T20:38:05",
+   "ts": "2026-12-28T19:27:58",
    "action": "candle_confirm_shadow",
    "ok": true
   },
   {
-   "ts": "2026-12-27T20:38:24",
+   "ts": "2026-12-28T19:28:11",
    "action": "data_lse_shadow",
    "ok": true
   },
   {
-   "ts": "2026-12-27T20:45:27",
-   "action": "risk_total",
+   "ts": "2026-12-28T19:39:06",
+   "action": "landscape_paksa",
    "ok": true
   },
   {
-   "ts": "2026-12-27T20:48:48",
+   "ts": "2026-12-28T19:41:10",
+   "action": "market_check",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T19:53:37",
+   "action": "modify",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T19:53:37",
+   "action": "trail",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T19:58:43",
    "action": "landscape_paksa",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T20:00:56",
+   "action": "market_check",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T20:20:54",
+   "action": "market_check",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T20:40:53",
+   "action": "market_check",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T20:51:04",
+   "action": "modify",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T20:51:04",
+   "action": "trail",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T20:58:24",
+   "action": "landscape_paksa",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T21:01:20",
+   "action": "market_check",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T21:04:13",
+   "action": "modify",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T21:04:13",
+   "action": "trail",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T21:20:30",
+   "action": "market_check",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T21:24:55",
+   "action": "modify",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T21:24:55",
+   "action": "trail",
+   "ok": true
+  },
+  {
+   "ts": "2026-12-28T21:40:29",
+   "action": "market_check",
    "ok": true
   }
  ],
  "koneksi": {
-  "ts": "2026-12-27T20:03:19",
+  "ts": "2026-12-28T18:58:49",
   "ok": true,
   "params": {
-   "symbol": "BTCUSD",
+   "symbol": "XAUUSD",
    "status_awal": "blank_chart",
    "status_akhir": "sehat"
   },
   "tindakan": [
    "ensure_front",
-   "tab_chart"
+   "tab_chart",
+   "tunggu",
+   "goto_symbol",
+   "tunggu"
   ],
   "alasan": []
  },
  "jadwal": {
   "fase": "auto",
   "hidup": true,
-  "ketika": "2026-12-27 20:47",
+  "ketika": "2026-12-28 21:58",
   "aksi": "mulai",
   "simbol": "BTCUSD",
   "alasan": "sesi BTCUSD buka -> mulai pasang sinyal/order",
-  "ts": 1798404498.3635514
+  "ts": 1798495229.0567138
  },
  "trades": [
   {
@@ -7772,7 +7802,13 @@
    "pnl": -47160.0,
    "kum": -10715145.75,
    "dd": -10820203.75
+  },
+  {
+   "ts": "2026-12-28T19:26:01",
+   "pnl": -72360.0,
+   "kum": -10787505.75,
+   "dd": -10892563.75
   }
  ],
- "n_trades_total": 319
+ "n_trades_total": 321
 }

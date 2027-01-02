@@ -8,7 +8,7 @@
    "armed": false,
    "arm_expires": null
   },
-  "dibuat_wib": "2027-01-02 14:02:08 WIB"
+  "dibuat_wib": "2027-01-02 14:15:09 WIB"
  },
  "insight": {
   "metrics": {
@@ -1319,7 +1319,7 @@
   }
  },
  "versi": 2,
- "dibuat": "2027-01-02T07:02:09",
+ "dibuat": "2027-01-02T07:15:11",
  "dataset": {
   "n": 1763,
   "berlabel": 1753,
@@ -1891,26 +1891,6 @@
  ],
  "audit": [
   {
-   "ts": "2027-01-01T19:52:03",
-   "action": "market_check",
-   "ok": true
-  },
-  {
-   "ts": "2027-01-01T20:12:52",
-   "action": "risk_total",
-   "ok": true
-  },
-  {
-   "ts": "2027-01-01T20:13:56",
-   "action": "order",
-   "ok": true
-  },
-  {
-   "ts": "2027-01-01T20:14:00",
-   "action": "candle_confirm_shadow",
-   "ok": true
-  },
-  {
    "ts": "2027-01-01T20:14:16",
    "action": "data_lse_shadow",
    "ok": true
@@ -2012,6 +1992,26 @@
   },
   {
    "ts": "2027-01-02T06:58:18",
+   "action": "be_moved",
+   "ok": true
+  },
+  {
+   "ts": "2027-01-02T07:11:35",
+   "action": "close_partial",
+   "ok": true
+  },
+  {
+   "ts": "2027-01-02T07:11:35",
+   "action": "be_moved",
+   "ok": true
+  },
+  {
+   "ts": "2027-01-02T07:11:49",
+   "action": "close_partial",
+   "ok": true
+  },
+  {
+   "ts": "2027-01-02T07:11:49",
    "action": "be_moved",
    "ok": true
   }
